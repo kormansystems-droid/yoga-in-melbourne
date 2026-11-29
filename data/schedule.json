@@ -195,24 +195,6 @@
       ],
       "classes": [
         {
-          "studio": "within-south-yarra",
-          "day": "Sun",
-          "time": "8:00–9:00 AM",
-          "class": "Strong Flow Yoga",
-          "dates": [
-            "2026-11-29"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Sun",
-          "time": "9:30–10:30 AM",
-          "class": "Yin Yoga",
-          "dates": [
-            "2026-11-29"
-          ]
-        },
-        {
           "studio": "warrior-one-brighton",
           "day": "Tue",
           "time": "6:00–7:00 AM",
@@ -363,15 +345,6 @@
           ]
         },
         {
-          "studio": "happy-melon-armadale",
-          "day": "Sun",
-          "time": "8:00–9:00 AM",
-          "class": "Yoga Flow",
-          "dates": [
-            "2026-11-29"
-          ]
-        },
-        {
           "studio": "here-yoga-port-melbourne",
           "day": "Tue",
           "time": "6:15–7:15 PM",
@@ -505,33 +478,6 @@
           "dates": [
             "2026-12-04"
           ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Sun",
-          "time": "8:00–9:00 AM",
-          "class": "Slow Flow",
-          "dates": [
-            "2026-11-29"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Sun",
-          "time": "9:30–10:45 AM",
-          "class": "Vinyasa Flow",
-          "dates": [
-            "2026-11-29"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Sun",
-          "time": "11:00–12:00 PM",
-          "class": "Yin Yoga",
-          "dates": [
-            "2026-11-29"
-          ]
         }
       ]
     },
@@ -659,6 +605,24 @@
           "dates": [
             "2026-12-04"
           ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Sat",
+          "time": "7:30–9:00 AM",
+          "class": "Strong Flow 90 Mins",
+          "dates": [
+            "2026-12-05"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Sat",
+          "time": "9:30–10:30 AM",
+          "class": "Strong Flow Yoga",
+          "dates": [
+            "2026-12-05"
+          ]
         }
       ]
     },
@@ -732,6 +696,15 @@
           "class": "Vinyasa Flow",
           "dates": [
             "2026-12-09"
+          ]
+        },
+        {
+          "studio": "good-vibes-collingwood",
+          "day": "Sat",
+          "time": "2:00–3:30 PM",
+          "class": "Meditation Masterclass",
+          "dates": [
+            "2026-12-12"
           ]
         },
         {
@@ -876,6 +849,24 @@
           ]
         },
         {
+          "studio": "warrior-one-mordialloc",
+          "day": "Sat",
+          "time": "8:00–9:00 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-05"
+          ]
+        },
+        {
+          "studio": "warrior-one-mordialloc",
+          "day": "Sat",
+          "time": "9:30–10:30 AM",
+          "class": "Slow Flow",
+          "dates": [
+            "2026-12-05"
+          ]
+        },
+        {
           "studio": "here-yoga-malvern",
           "day": "Mon",
           "time": "5:00–6:00 PM",
@@ -956,8 +947,8 @@
           "time": "8:30–9:30 AM",
           "class": "Dynamic Flow",
           "dates": [
-            "2026-11-29",
-            "2026-12-06"
+            "2026-12-06",
+            "2026-12-13"
           ]
         },
         {
@@ -966,8 +957,8 @@
           "time": "10:00–11:00 AM",
           "class": "Slow Flow",
           "dates": [
-            "2026-11-29",
-            "2026-12-06"
+            "2026-12-06",
+            "2026-12-13"
           ]
         }
       ]
