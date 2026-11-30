@@ -195,6 +195,24 @@
       ],
       "classes": [
         {
+          "studio": "within-south-yarra",
+          "day": "Sun",
+          "time": "8:00–9:00 AM",
+          "class": "Strong Flow Yoga",
+          "dates": [
+            "2026-12-06"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Sun",
+          "time": "9:30–10:30 AM",
+          "class": "Yin Yoga",
+          "dates": [
+            "2026-12-06"
+          ]
+        },
+        {
           "studio": "warrior-one-brighton",
           "day": "Tue",
           "time": "6:00–7:00 AM",
@@ -237,24 +255,6 @@
           "class": "Slow Flow & Yoga Nidra",
           "dates": [
             "2026-12-02"
-          ]
-        },
-        {
-          "studio": "warrior-one-mordialloc",
-          "day": "Mon",
-          "time": "6:00–7:00 AM",
-          "class": "Vinyasa Flow",
-          "dates": [
-            "2026-11-30"
-          ]
-        },
-        {
-          "studio": "warrior-one-mordialloc",
-          "day": "Mon",
-          "time": "9:30–10:30 AM",
-          "class": "Slow Flow",
-          "dates": [
-            "2026-11-30"
           ]
         },
         {
@@ -303,6 +303,24 @@
           "class": "Yin Yoga",
           "dates": [
             "2026-11-30"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Sun",
+          "time": "4:00–5:00 PM",
+          "class": "Slow Flow Yoga",
+          "dates": [
+            "2026-12-06"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Sun",
+          "time": "5:15–6:15 PM",
+          "class": "Yin Yoga",
+          "dates": [
+            "2026-12-06"
           ]
         },
         {
@@ -478,6 +496,33 @@
           "dates": [
             "2026-12-04"
           ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "8:00–9:00 AM",
+          "class": "Slow Flow",
+          "dates": [
+            "2026-12-06"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "9:30–10:45 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-06"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "11:00–12:00 PM",
+          "class": "Yin Yoga",
+          "dates": [
+            "2026-12-06"
+          ]
         }
       ]
     },
@@ -496,8 +541,8 @@
           "time": "6:15–7:15 AM",
           "class": "Hot Flow",
           "dates": [
-            "2026-11-30",
-            "2026-12-07"
+            "2026-12-07",
+            "2026-12-14"
           ]
         },
         {
@@ -506,8 +551,8 @@
           "time": "9:30–10:30 AM",
           "class": "Vinyasa flow",
           "dates": [
-            "2026-11-30",
-            "2026-12-07"
+            "2026-12-07",
+            "2026-12-14"
           ]
         },
         {
@@ -526,8 +571,8 @@
           "time": "4:00–5:00 PM",
           "class": "Vinyasa flow",
           "dates": [
-            "2026-11-29",
-            "2026-12-06"
+            "2026-12-06",
+            "2026-12-13"
           ]
         },
         {
@@ -536,8 +581,8 @@
           "time": "5:15–6:15 PM",
           "class": "Yin",
           "dates": [
-            "2026-11-29",
-            "2026-12-06"
+            "2026-12-06",
+            "2026-12-13"
           ]
         }
       ]
@@ -708,6 +753,33 @@
           ]
         },
         {
+          "studio": "good-vibes-collingwood",
+          "day": "Sun",
+          "time": "2:00–3:00 PM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "studio": "good-vibes-collingwood",
+          "day": "Sun",
+          "time": "3:30–4:30 PM",
+          "class": "Keep It Mellow",
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "studio": "good-vibes-collingwood",
+          "day": "Sun",
+          "time": "5:00–6:00 PM",
+          "class": "Yin",
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        {
           "studio": "good-vibes-northcote",
           "day": "Wed",
           "time": "10:00–11:00 AM",
@@ -727,35 +799,7 @@
         "Sarah Metzger",
         "Sara Metzger"
       ],
-      "classes": [
-        {
-          "studio": "here-yoga-port-melbourne",
-          "day": "Wed",
-          "time": "5:00–6:00 PM",
-          "class": "Dynamic Flow",
-          "dates": [
-            "2026-12-02"
-          ]
-        },
-        {
-          "studio": "here-yoga-port-melbourne",
-          "day": "Wed",
-          "time": "6:15–7:15 PM",
-          "class": "Slow Flow",
-          "dates": [
-            "2026-12-02"
-          ]
-        },
-        {
-          "studio": "here-yoga-port-melbourne",
-          "day": "Wed",
-          "time": "7:30–8:30 PM",
-          "class": "Yin",
-          "dates": [
-            "2026-12-02"
-          ]
-        }
-      ]
+      "classes": []
     },
     "Shelley Armstrong": {
       "name": {
@@ -812,15 +856,6 @@
         "Stephanie Phillip"
       ],
       "classes": [
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Mon",
-          "time": "10:45–11:45 AM",
-          "class": "Yin & Sound Bowls",
-          "dates": [
-            "2026-11-30"
-          ]
-        },
         {
           "studio": "warrior-one-brighton",
           "day": "Mon",
