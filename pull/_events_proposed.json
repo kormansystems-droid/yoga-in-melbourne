@@ -11,30 +11,6 @@
       "source": "manual"
     },
     {
-      "id": "momence:34431:community kirtan - by donation",
-      "studio": "grass-roots-st-kilda",
-      "kind": "workshop",
-      "title": "Community Kirtan - By Donation",
-      "teacher": "Heidi Mellican",
-      "starts": "2026-11-27T18:30:00+11:00",
-      "ends": "2026-11-27T20:00:00+11:00",
-      "price": null,
-      "url": "https://momence.com/s/145371167",
-      "source": "momence"
-    },
-    {
-      "id": "momence:44752:yin to release and replenish",
-      "studio": "kozen-yoga-hawthorn",
-      "kind": "workshop",
-      "title": "Yin to Release and Replenish",
-      "teacher": "Taryn Ipenburg",
-      "starts": "2026-11-27T18:45:00+11:00",
-      "ends": "2026-11-27T20:45:00+11:00",
-      "price": 67,
-      "url": "https://momence.com/s/145648858",
-      "source": "momence"
-    },
-    {
       "id": "momence:34431:unwind the year: live music + embodied f",
       "studio": "grass-roots-st-kilda",
       "kind": "workshop",
@@ -201,6 +177,18 @@
       "price": null,
       "url": "https://warrioroneyoga.com.au/workshops/",
       "source": "page"
+    },
+    {
+      "id": "momence:34431:full moon sound meditation with phoebe d",
+      "studio": "grass-roots-st-kilda",
+      "kind": "workshop",
+      "title": "Full Moon Sound Meditation with Phoebe Dubar (IKSRE)",
+      "teacher": "Phoebe Dubar",
+      "starts": "2027-02-21T19:00:00+11:00",
+      "ends": "2027-02-21T20:15:00+11:00",
+      "price": 45,
+      "url": "https://momence.com/s/147714981",
+      "source": "momence"
     },
     {
       "id": "page:https://warrioroneyoga.com.au/workshops/#the-perimenopause-conversation-understanding",

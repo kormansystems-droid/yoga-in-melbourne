@@ -1,13 +1,11 @@
 # Events: proposed changes
 
-16 new · 4 changed · 26 dropped · 21 live after this.
+16 new · 3 changed · 27 dropped · 20 live after this.
 
 Nothing here is on the site. Reply with what to keep and I will publish it.
 
 ## New
 
-- **Yin to Release and Replenish** · 2026-11-27 · kozen-yoga-hawthorn · Taryn Ipenburg · $67  
-  https://momence.com/s/145648858
 - **Unwind the Year: Live Music + Embodied Flow** · 2026-12-04 · grass-roots-st-kilda · Shelley Armstrong + Phoebe Dubar (IKSRE) · $75  
   https://momence.com/s/146627700
 - **VOCAL ALCHEMY: RECLAIMING THE HUMAN VOICE** · 2026-12-11 · grass-roots-st-kilda · Lena Ingram · $60  
@@ -32,6 +30,8 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
   https://warrioroneyoga.com.au/workshops/
 - **Monthly Sound Immersion with Julie Pagel** · 2027-02-21 · warrior-one-mordialloc · price n/a  
   https://warrioroneyoga.com.au/workshops/
+- **Full Moon Sound Meditation with Phoebe Dubar (IKSRE)** · 2027-02-21 · grass-roots-st-kilda · Phoebe Dubar · $45  
+  https://momence.com/s/147714981
 - **The Perimenopause Conversation: Understanding What's Happening to Your Body** · 2027-02-24 · warrior-one-mordialloc · $55  
   https://warrioroneyoga.com.au/workshops/
 - **The Second Spring- Peri to Post Menopause Mini Urban Retreat** · 2027-02-28 · grass-roots-st-kilda · Rachel Goldenberg · $180  
@@ -41,7 +41,6 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
 
 ## Changed
 
-- **Community Kirtan - By Donation**: title: 'Community Kirtan' → 'Community Kirtan - By Donation'; starts: '2026-09-18T18:30:00+10:00' → '2026-11-27T18:30:00+11:00'; price: 'By donation' → None; url: 'https://momence.com/s/140239910' → 'https://momence.com/s/145371167'
 - **Sound Bath, Candlelit Yin and Cacao Ceremony**: starts: '2026-09-18T18:30:00+10:00' → '2026-12-11T18:30:00+11:00'; url: 'https://momence.com/s/141674215' → 'https://momence.com/s/147281425'
 - **The Subtle Body: 4 week immersive course**: starts: '2026-10-06T19:15:00+11:00' → '2027-02-02T19:15:00+11:00'; price: 175 → 195; url: 'https://momence.com/s/141692801' → 'https://momence.com/s/147394762'
 - **Strong Asana — community workshop with Masha**: starts: '2026-08-29T12:00:00+10:00' → '2027-08-29T12:00:00+10:00'
@@ -68,6 +67,7 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
 - **Yintention Day Retreat** · date unknown · studio n/a · price n/a
 - **Yintention Day Retreat** · date unknown · studio n/a · price n/a
 - **Ceremonial Breathwork Journey: Manifestation** · 2026-09-12 · grass-roots-st-kilda · Duaa Dahho · $80
+- **Community Kirtan** · 2026-09-18 · grass-roots-st-kilda · Heidi Mellican · By donation
 - **An Evening of Yin and Cello** · 2026-10-09 · kozen-yoga-hawthorn · Ryan  Chhajed · $65
 - **Yin Yoga Teacher Training** · date unknown · studio n/a · price n/a
 - **Spring Resonance** · 2026-10-18 · warrior-one-mordialloc · $75
