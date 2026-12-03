@@ -507,15 +507,6 @@
         {
           "studio": "warrior-one-brighton",
           "day": "Fri",
-          "time": "6:00–7:00 AM",
-          "class": "Vinyasa Flow",
-          "dates": [
-            "2026-12-04"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Fri",
           "time": "7:30–8:30 AM",
           "class": "Vinyasa Flow",
           "dates": [
@@ -665,15 +656,6 @@
           "class": "Strong Flow Yoga",
           "dates": [
             "2026-12-09"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Fri",
-          "time": "6:00–7:00 AM",
-          "class": "Strong Flow Yoga",
-          "dates": [
-            "2026-12-04"
           ]
         },
         {
@@ -990,8 +972,8 @@
           "time": "5:00–6:00 PM",
           "class": "Dynamic Flow",
           "dates": [
-            "2026-12-03",
-            "2026-12-10"
+            "2026-12-10",
+            "2026-12-17"
           ]
         },
         {
@@ -1000,8 +982,8 @@
           "time": "6:15–7:15 PM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-03",
-            "2026-12-10"
+            "2026-12-10",
+            "2026-12-17"
           ]
         },
         {
@@ -1010,8 +992,8 @@
           "time": "7:30–8:30 PM",
           "class": "Yin",
           "dates": [
-            "2026-12-03",
-            "2026-12-10"
+            "2026-12-10",
+            "2026-12-17"
           ]
         },
         {
