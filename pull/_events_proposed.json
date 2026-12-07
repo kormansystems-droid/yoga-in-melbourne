@@ -11,18 +11,6 @@
       "source": "manual"
     },
     {
-      "id": "momence:34431:unwind the year: live music + embodied f",
-      "studio": "grass-roots-st-kilda",
-      "kind": "workshop",
-      "title": "Unwind the Year: Live Music + Embodied Flow",
-      "teacher": "Shelley Armstrong + Phoebe Dubar (IKSRE)",
-      "starts": "2026-12-04T18:30:00+11:00",
-      "ends": "2026-12-04T20:00:00+11:00",
-      "price": 75,
-      "url": "https://momence.com/s/146627700",
-      "source": "momence"
-    },
-    {
       "id": "momence:33014:sound bath, candlelit yin and cacao cere",
       "studio": "good-vibes-collingwood",
       "kind": "workshop",
@@ -56,6 +44,18 @@
       "ends": "2026-12-12T15:30:00+11:00",
       "price": 40,
       "url": "https://momence.com/s/147253459",
+      "source": "momence"
+    },
+    {
+      "id": "momence:44752:vocal flow: heart songs and mantra",
+      "studio": "kozen-yoga-hawthorn",
+      "kind": "workshop",
+      "title": "Vocal Flow: Heart Songs and Mantra",
+      "teacher": "Jill Devine",
+      "starts": "2026-12-15T19:30:00+11:00",
+      "ends": "2026-12-15T20:30:00+11:00",
+      "price": 0,
+      "url": "https://momence.com/s/147989281",
       "source": "momence"
     },
     {
@@ -167,6 +167,18 @@
       "source": "momence"
     },
     {
+      "id": "momence:34431:the second spring- peri to post menopaus",
+      "studio": "grass-roots-st-kilda",
+      "kind": "workshop",
+      "title": "The Second Spring- Peri to Post Menopause Mini Urban Retreat",
+      "teacher": "Rachel Goldenberg",
+      "starts": "2027-02-21T11:30:00+11:00",
+      "ends": "2027-02-21T15:30:00+11:00",
+      "price": 160,
+      "url": "https://momence.com/s/146888101",
+      "source": "momence"
+    },
+    {
       "id": "page:https://warrioroneyoga.com.au/workshops/#monthly-sound-immersion-with-julie-pagel",
       "studio": "warrior-one-mordialloc",
       "kind": "workshop",
@@ -201,18 +213,6 @@
       "price": 55,
       "url": "https://warrioroneyoga.com.au/workshops/",
       "source": "page"
-    },
-    {
-      "id": "momence:34431:the second spring- peri to post menopaus",
-      "studio": "grass-roots-st-kilda",
-      "kind": "workshop",
-      "title": "The Second Spring- Peri to Post Menopause Mini Urban Retreat",
-      "teacher": "Rachel Goldenberg",
-      "starts": "2027-02-28T12:00:00+11:00",
-      "ends": "2027-02-28T16:00:00+11:00",
-      "price": 180,
-      "url": "https://momence.com/s/146888101",
-      "source": "momence"
     },
     {
       "id": "momence:34431:yin path 30 hr teacher training",

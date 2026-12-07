@@ -6,12 +6,12 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
 
 ## New
 
-- **Unwind the Year: Live Music + Embodied Flow** · 2026-12-04 · grass-roots-st-kilda · Shelley Armstrong + Phoebe Dubar (IKSRE) · $75  
-  https://momence.com/s/146627700
 - **VOCAL ALCHEMY: RECLAIMING THE HUMAN VOICE** · 2026-12-11 · grass-roots-st-kilda · Lena Ingram · $60  
   https://momence.com/s/147285319
 - **Meditation Masterclass** · 2026-12-12 · good-vibes-collingwood · Ryan  . · $40  
   https://momence.com/s/147253459
+- **Vocal Flow: Heart Songs and Mantra** · 2026-12-15 · kozen-yoga-hawthorn · Jill Devine · free  
+  https://momence.com/s/147989281
 - **Christmas Celebration Class** · 2026-12-19 · kozen-yoga-hawthorn · Amy Auge · free  
   https://momence.com/s/147286488
 - **Christmas Celebration Morning Tea** · 2026-12-19 · kozen-yoga-hawthorn · Amy Auge · price n/a  
@@ -28,14 +28,14 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
   https://warrioroneyoga.com.au/workshops/
 - **Beyond the Basics: The Art of Asana** · 2027-01-23 · warrior-one-mornington · $60  
   https://warrioroneyoga.com.au/workshops/
+- **The Second Spring- Peri to Post Menopause Mini Urban Retreat** · 2027-02-21 · grass-roots-st-kilda · Rachel Goldenberg · $160  
+  https://momence.com/s/146888101
 - **Monthly Sound Immersion with Julie Pagel** · 2027-02-21 · warrior-one-mordialloc · price n/a  
   https://warrioroneyoga.com.au/workshops/
 - **Full Moon Sound Meditation with Phoebe Dubar (IKSRE)** · 2027-02-21 · grass-roots-st-kilda · Phoebe Dubar · $45  
   https://momence.com/s/147714981
 - **The Perimenopause Conversation: Understanding What's Happening to Your Body** · 2027-02-24 · warrior-one-mordialloc · $55  
   https://warrioroneyoga.com.au/workshops/
-- **The Second Spring- Peri to Post Menopause Mini Urban Retreat** · 2027-02-28 · grass-roots-st-kilda · Rachel Goldenberg · $180  
-  https://momence.com/s/146888101
 - **Yin Path 30 Hr Teacher Training** · 2027-03-06 · grass-roots-st-kilda · Janita Doelken &  Alessia Frisina · $1150  
   https://momence.com/s/143278376
 
