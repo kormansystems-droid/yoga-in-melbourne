@@ -200,7 +200,7 @@
           "time": "5:00–6:00 PM",
           "class": "Slow Flow Yoga",
           "dates": [
-            "2026-12-09"
+            "2026-12-16"
           ]
         },
         {
@@ -209,7 +209,7 @@
           "time": "6:15–7:15 PM",
           "class": "Strong Flow Yoga",
           "dates": [
-            "2026-12-09"
+            "2026-12-16"
           ]
         },
         {
@@ -218,7 +218,7 @@
           "time": "7:30–8:30 PM",
           "class": "Yin Yoga",
           "dates": [
-            "2026-12-09"
+            "2026-12-16"
           ]
         },
         {
@@ -300,6 +300,33 @@
           "class": "Slow Flow & Yoga Nidra",
           "dates": [
             "2026-12-15"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Wed",
+          "time": "9:30–10:30 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Wed",
+          "time": "10:45–11:45 AM",
+          "class": "Yin & Myofascial Release",
+          "dates": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Wed",
+          "time": "12:15–1:15 PM",
+          "class": "Slow Flow & Yoga Nidra",
+          "dates": [
+            "2026-12-16"
           ]
         },
         {
@@ -452,6 +479,15 @@
           ]
         },
         {
+          "studio": "happy-melon-armadale",
+          "day": "Wed",
+          "time": "9:30–10:30 AM",
+          "class": "Yoga Flow",
+          "dates": [
+            "2026-12-16"
+          ]
+        },
+        {
           "studio": "here-yoga-port-melbourne",
           "day": "Tue",
           "time": "6:15–7:15 PM",
@@ -477,7 +513,8 @@
           "time": "6:15–7:15 PM",
           "class": "Stronger Flow",
           "dates": [
-            "2026-12-16"
+            "2026-12-16",
+            "2026-12-23"
           ]
         },
         {
@@ -486,7 +523,8 @@
           "time": "7:30–8:30 PM",
           "class": "Yin Yoga",
           "dates": [
-            "2026-12-16"
+            "2026-12-16",
+            "2026-12-23"
           ]
         },
         {
@@ -758,6 +796,33 @@
       "classes": [
         {
           "studio": "within-south-yarra",
+          "day": "Wed",
+          "time": "6:00–7:00 AM",
+          "class": "Strong Flow Yoga",
+          "dates": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Wed",
+          "time": "7:30–8:30 AM",
+          "class": "Slow Flow Yoga",
+          "dates": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Wed",
+          "time": "9:30–10:30 AM",
+          "class": "Strong Flow Yoga",
+          "dates": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
           "day": "Fri",
           "time": "6:00–7:00 AM",
           "class": "Strong Flow Yoga",
@@ -950,6 +1015,24 @@
       ],
       "classes": [
         {
+          "studio": "here-yoga-port-melbourne",
+          "day": "Wed",
+          "time": "6:15–7:15 PM",
+          "class": "Slow Flow",
+          "dates": [
+            "2026-12-23"
+          ]
+        },
+        {
+          "studio": "here-yoga-port-melbourne",
+          "day": "Wed",
+          "time": "7:30–8:30 PM",
+          "class": "Yin",
+          "dates": [
+            "2026-12-23"
+          ]
+        },
+        {
           "studio": "here-yoga-malvern",
           "day": "Mon",
           "time": "5:00–6:00 PM",
@@ -995,8 +1078,8 @@
           "time": "6:15–7:30 PM",
           "class": "Slow Flow + Restorative (75mins)",
           "dates": [
-            "2026-12-09",
-            "2026-12-16"
+            "2026-12-16",
+            "2026-12-23"
           ]
         },
         {
@@ -1181,7 +1264,6 @@
           "time": "5:00–6:00 PM",
           "class": "Dynamic Flow",
           "dates": [
-            "2026-12-10",
             "2026-12-17"
           ]
         },
@@ -1191,7 +1273,6 @@
           "time": "6:15–7:15 PM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-10",
             "2026-12-17"
           ]
         },
