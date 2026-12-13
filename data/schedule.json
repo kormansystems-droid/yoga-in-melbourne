@@ -222,24 +222,6 @@
           ]
         },
         {
-          "studio": "within-south-yarra",
-          "day": "Sun",
-          "time": "8:00–9:00 AM",
-          "class": "Strong Flow Yoga",
-          "dates": [
-            "2026-12-13"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Sun",
-          "time": "9:30–10:30 AM",
-          "class": "Yin Yoga",
-          "dates": [
-            "2026-12-13"
-          ]
-        },
-        {
           "studio": "warrior-one-brighton",
           "day": "Mon",
           "time": "6:00–7:00 AM",
@@ -330,6 +312,24 @@
           ]
         },
         {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "6:00–7:00 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "7:30–8:30 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        {
           "studio": "warrior-one-mordialloc",
           "day": "Mon",
           "time": "6:00–7:00 AM",
@@ -353,7 +353,7 @@
           "time": "6:00–7:00 AM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2026-12-12"
+            "2026-12-19"
           ]
         },
         {
@@ -362,7 +362,7 @@
           "time": "9:30–10:30 AM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-12"
+            "2026-12-19"
           ]
         },
         {
@@ -428,24 +428,6 @@
           "class": "Yin Yoga",
           "dates": [
             "2026-12-14"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Sun",
-          "time": "4:00–5:00 PM",
-          "class": "Slow Flow Yoga",
-          "dates": [
-            "2026-12-13"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Sun",
-          "time": "5:15–6:15 PM",
-          "class": "Yin Yoga",
-          "dates": [
-            "2026-12-13"
           ]
         },
         {
@@ -671,7 +653,7 @@
           "time": "8:00–9:00 AM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-12"
+            "2026-12-19"
           ]
         },
         {
@@ -680,7 +662,7 @@
           "time": "9:30–10:45 AM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2026-12-12"
+            "2026-12-19"
           ]
         },
         {
@@ -689,22 +671,13 @@
           "time": "11:00–12:00 PM",
           "class": "Yin Yoga",
           "dates": [
-            "2026-12-12"
+            "2026-12-19"
           ]
         },
         {
           "studio": "warrior-one-brighton",
           "day": "Sun",
-          "time": "8:00–9:00 AM",
-          "class": "Slow Flow",
-          "dates": [
-            "2026-12-13"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Sun",
-          "time": "9:30–10:45 AM",
+          "time": "5:00–6:00 PM",
           "class": "Vinyasa Flow",
           "dates": [
             "2026-12-13"
@@ -713,8 +686,17 @@
         {
           "studio": "warrior-one-brighton",
           "day": "Sun",
-          "time": "11:00–12:00 PM",
-          "class": "Yin Yoga",
+          "time": "6:15–7:15 PM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "7:30–8:30 PM",
+          "class": "Yin Yoga & Meditation",
           "dates": [
             "2026-12-13"
           ]
@@ -762,12 +744,21 @@
         },
         {
           "studio": "grass-roots-st-kilda",
+          "day": "Thu",
+          "time": "7:00–8:00 AM",
+          "class": "Vinyasa flow",
+          "dates": [
+            "2026-12-24"
+          ]
+        },
+        {
+          "studio": "grass-roots-st-kilda",
           "day": "Sun",
           "time": "4:00–5:00 PM",
           "class": "Vinyasa flow",
           "dates": [
-            "2026-12-13",
-            "2026-12-20"
+            "2026-12-20",
+            "2026-12-27"
           ]
         },
         {
@@ -776,8 +767,8 @@
           "time": "5:15–6:15 PM",
           "class": "Yin",
           "dates": [
-            "2026-12-13",
-            "2026-12-20"
+            "2026-12-20",
+            "2026-12-27"
           ]
         }
       ]
@@ -844,6 +835,24 @@
           "class": "Strong Flow Yoga",
           "dates": [
             "2026-12-18"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Sat",
+          "time": "7:30–9:00 AM",
+          "class": "Strong Flow 90 Mins",
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Sat",
+          "time": "9:30–10:30 AM",
+          "class": "Strong Flow Yoga",
+          "dates": [
+            "2026-12-19"
           ]
         }
       ]
@@ -930,7 +939,6 @@
           "time": "2:00–3:00 PM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2026-12-13",
             "2026-12-20"
           ]
         },
@@ -940,7 +948,6 @@
           "time": "3:30–4:30 PM",
           "class": "Keep It Mellow",
           "dates": [
-            "2026-12-13",
             "2026-12-20"
           ]
         },
@@ -950,7 +957,6 @@
           "time": "5:00–6:00 PM",
           "class": "Yin",
           "dates": [
-            "2026-12-13",
             "2026-12-20"
           ]
         },
@@ -1055,6 +1061,24 @@
         },
         {
           "studio": "grass-roots-st-kilda",
+          "day": "Thu",
+          "time": "7:00–8:00 AM",
+          "class": "Vinyasa flow",
+          "dates": [
+            "2026-12-17"
+          ]
+        },
+        {
+          "studio": "grass-roots-st-kilda",
+          "day": "Thu",
+          "time": "9:30–10:30 AM",
+          "class": "Vinyasa flow",
+          "dates": [
+            "2026-12-17"
+          ]
+        },
+        {
+          "studio": "grass-roots-st-kilda",
           "day": "Fri",
           "time": "7:30–8:30 AM",
           "class": "Slow Flow",
@@ -1141,24 +1165,6 @@
         },
         {
           "studio": "warrior-one-brighton",
-          "day": "Sat",
-          "time": "10:45–11:45 AM",
-          "class": "Yin & Sound Bowls",
-          "dates": [
-            "2026-12-12"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Sat",
-          "time": "12:15–1:15 PM",
-          "class": "Slow Flow",
-          "dates": [
-            "2026-12-12"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
           "day": "Sun",
           "time": "10:45–11:45 AM",
           "class": "Yin & Sound Bowls",
@@ -1209,6 +1215,24 @@
           "class": "Slow Flow",
           "dates": [
             "2026-12-18"
+          ]
+        },
+        {
+          "studio": "warrior-one-mordialloc",
+          "day": "Sat",
+          "time": "8:00–9:00 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        {
+          "studio": "warrior-one-mordialloc",
+          "day": "Sat",
+          "time": "9:30–10:30 AM",
+          "class": "Slow Flow",
+          "dates": [
+            "2026-12-19"
           ]
         },
         {
@@ -1280,8 +1304,8 @@
           "time": "8:30–9:30 AM",
           "class": "Dynamic Flow",
           "dates": [
-            "2026-12-13",
-            "2026-12-20"
+            "2026-12-20",
+            "2026-12-27"
           ]
         },
         {
@@ -1290,8 +1314,8 @@
           "time": "10:00–11:00 AM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-13",
-            "2026-12-20"
+            "2026-12-20",
+            "2026-12-27"
           ]
         }
       ]
