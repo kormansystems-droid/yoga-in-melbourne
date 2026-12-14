@@ -11,42 +11,6 @@
       "source": "manual"
     },
     {
-      "id": "momence:33014:sound bath, candlelit yin and cacao cere",
-      "studio": "good-vibes-collingwood",
-      "kind": "workshop",
-      "title": "Sound Bath, Candlelit Yin and Cacao Ceremony",
-      "teacher": "Georgia .",
-      "starts": "2026-12-11T18:30:00+11:00",
-      "ends": "2026-12-11T20:00:00+11:00",
-      "price": 70,
-      "url": "https://momence.com/s/147281425",
-      "source": "momence"
-    },
-    {
-      "id": "momence:34431:vocal alchemy: reclaiming the human voic",
-      "studio": "grass-roots-st-kilda",
-      "kind": "workshop",
-      "title": "VOCAL ALCHEMY: RECLAIMING THE HUMAN VOICE",
-      "teacher": "Lena Ingram",
-      "starts": "2026-12-11T18:30:00+11:00",
-      "ends": "2026-12-11T20:00:00+11:00",
-      "price": 60,
-      "url": "https://momence.com/s/147285319",
-      "source": "momence"
-    },
-    {
-      "id": "momence:33014:meditation masterclass",
-      "studio": "good-vibes-collingwood",
-      "kind": "workshop",
-      "title": "Meditation Masterclass",
-      "teacher": "Ryan  .",
-      "starts": "2026-12-12T14:00:00+11:00",
-      "ends": "2026-12-12T15:30:00+11:00",
-      "price": 40,
-      "url": "https://momence.com/s/147253459",
-      "source": "momence"
-    },
-    {
       "id": "momence:44752:vocal flow: heart songs and mantra",
       "studio": "kozen-yoga-hawthorn",
       "kind": "workshop",
@@ -200,6 +164,18 @@
       "ends": "2027-02-21T20:15:00+11:00",
       "price": 45,
       "url": "https://momence.com/s/147714981",
+      "source": "momence"
+    },
+    {
+      "id": "momence:34431:sound meditation (live acoustic set)",
+      "studio": "grass-roots-st-kilda",
+      "kind": "workshop",
+      "title": "Sound Meditation (live acoustic set)",
+      "teacher": "Phoebe Dubar",
+      "starts": "2027-02-21T19:00:00+11:00",
+      "ends": "2027-02-21T20:15:00+11:00",
+      "price": 45,
+      "url": "https://momence.com/s/148499521",
       "source": "momence"
     },
     {

@@ -1,15 +1,11 @@
 # Events: proposed changes
 
-16 new · 3 changed · 27 dropped · 20 live after this.
+15 new · 2 changed · 28 dropped · 18 live after this.
 
 Nothing here is on the site. Reply with what to keep and I will publish it.
 
 ## New
 
-- **VOCAL ALCHEMY: RECLAIMING THE HUMAN VOICE** · 2026-12-11 · grass-roots-st-kilda · Lena Ingram · $60  
-  https://momence.com/s/147285319
-- **Meditation Masterclass** · 2026-12-12 · good-vibes-collingwood · Ryan  . · $40  
-  https://momence.com/s/147253459
 - **Vocal Flow: Heart Songs and Mantra** · 2026-12-15 · kozen-yoga-hawthorn · Jill Devine · free  
   https://momence.com/s/147989281
 - **Christmas Celebration Class** · 2026-12-19 · kozen-yoga-hawthorn · Amy Auge · free  
@@ -34,6 +30,8 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
   https://warrioroneyoga.com.au/workshops/
 - **Full Moon Sound Meditation with Phoebe Dubar (IKSRE)** · 2027-02-21 · grass-roots-st-kilda · Phoebe Dubar · $45  
   https://momence.com/s/147714981
+- **Sound Meditation (live acoustic set)** · 2027-02-21 · grass-roots-st-kilda · Phoebe Dubar · $45  
+  https://momence.com/s/148499521
 - **The Perimenopause Conversation: Understanding What's Happening to Your Body** · 2027-02-24 · warrior-one-mordialloc · $55  
   https://warrioroneyoga.com.au/workshops/
 - **Yin Path 30 Hr Teacher Training** · 2027-03-06 · grass-roots-st-kilda · Janita Doelken &  Alessia Frisina · $1150  
@@ -41,7 +39,6 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
 
 ## Changed
 
-- **Sound Bath, Candlelit Yin and Cacao Ceremony**: starts: '2026-09-18T18:30:00+10:00' → '2026-12-11T18:30:00+11:00'; url: 'https://momence.com/s/141674215' → 'https://momence.com/s/147281425'
 - **The Subtle Body: 4 week immersive course**: starts: '2026-10-06T19:15:00+11:00' → '2027-02-02T19:15:00+11:00'; price: 175 → 195; url: 'https://momence.com/s/141692801' → 'https://momence.com/s/147394762'
 - **Strong Asana — community workshop with Masha**: starts: '2026-08-29T12:00:00+10:00' → '2027-08-29T12:00:00+10:00'
 
@@ -68,6 +65,7 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
 - **Yintention Day Retreat** · date unknown · studio n/a · price n/a
 - **Ceremonial Breathwork Journey: Manifestation** · 2026-09-12 · grass-roots-st-kilda · Duaa Dahho · $80
 - **Community Kirtan** · 2026-09-18 · grass-roots-st-kilda · Heidi Mellican · By donation
+- **Sound Bath, Candlelit Yin and Cacao Ceremony** · 2026-09-18 · good-vibes-collingwood · Georgia H · $70
 - **An Evening of Yin and Cello** · 2026-10-09 · kozen-yoga-hawthorn · Ryan  Chhajed · $65
 - **Yin Yoga Teacher Training** · date unknown · studio n/a · price n/a
 - **Spring Resonance** · 2026-10-18 · warrior-one-mordialloc · $75
