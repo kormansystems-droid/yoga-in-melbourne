@@ -11,54 +11,6 @@
       "source": "manual"
     },
     {
-      "id": "momence:44752:vocal flow: heart songs and mantra",
-      "studio": "kozen-yoga-hawthorn",
-      "kind": "workshop",
-      "title": "Vocal Flow: Heart Songs and Mantra",
-      "teacher": "Jill Devine",
-      "starts": "2026-12-15T19:30:00+11:00",
-      "ends": "2026-12-15T20:30:00+11:00",
-      "price": 0,
-      "url": "https://momence.com/s/147989281",
-      "source": "momence"
-    },
-    {
-      "id": "momence:44752:christmas celebration class",
-      "studio": "kozen-yoga-hawthorn",
-      "kind": "workshop",
-      "title": "Christmas Celebration Class",
-      "teacher": "Amy Auge",
-      "starts": "2026-12-19T09:00:00+11:00",
-      "ends": "2026-12-19T10:00:00+11:00",
-      "price": 0,
-      "url": "https://momence.com/s/147286488",
-      "source": "momence"
-    },
-    {
-      "id": "momence:44752:christmas celebration morning tea",
-      "studio": "kozen-yoga-hawthorn",
-      "kind": "workshop",
-      "title": "Christmas Celebration Morning Tea",
-      "teacher": "Amy Auge",
-      "starts": "2026-12-19T10:15:00+11:00",
-      "ends": "2026-12-19T12:15:00+11:00",
-      "price": null,
-      "url": "https://momence.com/s/147286493",
-      "source": "momence"
-    },
-    {
-      "id": "momence:34431:end of year community carpark party",
-      "studio": "grass-roots-st-kilda",
-      "kind": "workshop",
-      "title": "End of Year Community Carpark Party",
-      "teacher": "Various Teachers",
-      "starts": "2026-12-19T16:00:00+11:00",
-      "ends": "2026-12-19T19:00:00+11:00",
-      "price": null,
-      "url": "https://momence.com/s/147286495",
-      "source": "momence"
-    },
-    {
       "id": "momence:40780:release and restore - a dynamic meditati",
       "studio": "here-yoga-port-melbourne",
       "kind": "workshop",
@@ -68,6 +20,18 @@
       "ends": "2026-12-31T12:15:00+11:00",
       "price": 50,
       "url": "https://momence.com/s/147506885",
+      "source": "momence"
+    },
+    {
+      "id": "momence:40780:the art of living - a new year's day gat",
+      "studio": "here-yoga-malvern",
+      "kind": "workshop",
+      "title": "THE ART OF LIVING - A New Year's Day Gathering",
+      "teacher": "Melissa Mai",
+      "starts": "2027-01-01T13:30:00+11:00",
+      "ends": "2027-01-01T15:30:00+11:00",
+      "price": 50,
+      "url": "https://momence.com/s/148877263",
       "source": "momence"
     },
     {
@@ -153,18 +117,6 @@
       "price": null,
       "url": "https://warrioroneyoga.com.au/workshops/",
       "source": "page"
-    },
-    {
-      "id": "momence:34431:full moon sound meditation with phoebe d",
-      "studio": "grass-roots-st-kilda",
-      "kind": "workshop",
-      "title": "Full Moon Sound Meditation with Phoebe Dubar (IKSRE)",
-      "teacher": "Phoebe Dubar",
-      "starts": "2027-02-21T19:00:00+11:00",
-      "ends": "2027-02-21T20:15:00+11:00",
-      "price": 45,
-      "url": "https://momence.com/s/147714981",
-      "source": "momence"
     },
     {
       "id": "momence:34431:sound meditation (live acoustic set)",

@@ -1,21 +1,15 @@
 # Events: proposed changes
 
-15 new · 2 changed · 28 dropped · 18 live after this.
+11 new · 2 changed · 28 dropped · 14 live after this.
 
 Nothing here is on the site. Reply with what to keep and I will publish it.
 
 ## New
 
-- **Vocal Flow: Heart Songs and Mantra** · 2026-12-15 · kozen-yoga-hawthorn · Jill Devine · free  
-  https://momence.com/s/147989281
-- **Christmas Celebration Class** · 2026-12-19 · kozen-yoga-hawthorn · Amy Auge · free  
-  https://momence.com/s/147286488
-- **Christmas Celebration Morning Tea** · 2026-12-19 · kozen-yoga-hawthorn · Amy Auge · price n/a  
-  https://momence.com/s/147286493
-- **End of Year Community Carpark Party** · 2026-12-19 · grass-roots-st-kilda · Various Teachers · price n/a  
-  https://momence.com/s/147286495
 - **Release and Restore - A dynamic meditation and restorative Yoga ritual.** · 2026-12-31 · here-yoga-port-melbourne · Candice Towson · $50  
   https://momence.com/s/147506885
+- **THE ART OF LIVING - A New Year's Day Gathering** · 2027-01-01 · here-yoga-malvern · Melissa Mai · $50  
+  https://momence.com/s/148877263
 - **New Year's Day Kirtan with Heidi** · 2027-01-01 · warrior-one-mornington · $40  
   https://warrioroneyoga.com.au/workshops/
 - **Begin: A Yoga Journey** · 2027-01-09 · good-vibes-collingwood · Ryan & Jane . · $275  
@@ -28,8 +22,6 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
   https://momence.com/s/146888101
 - **Monthly Sound Immersion with Julie Pagel** · 2027-02-21 · warrior-one-mordialloc · price n/a  
   https://warrioroneyoga.com.au/workshops/
-- **Full Moon Sound Meditation with Phoebe Dubar (IKSRE)** · 2027-02-21 · grass-roots-st-kilda · Phoebe Dubar · $45  
-  https://momence.com/s/147714981
 - **Sound Meditation (live acoustic set)** · 2027-02-21 · grass-roots-st-kilda · Phoebe Dubar · $45  
   https://momence.com/s/148499521
 - **The Perimenopause Conversation: Understanding What's Happening to Your Body** · 2027-02-24 · warrior-one-mordialloc · $55  
