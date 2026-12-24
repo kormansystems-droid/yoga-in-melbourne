@@ -297,11 +297,11 @@
         },
         {
           "studio": "within-south-yarra",
-          "day": "Fri",
+          "day": "Thu",
           "time": "9:30–10:30 AM",
-          "class": "Strong Flow 90 Mins",
+          "class": "Strong Flow Yoga",
           "dates": [
-            "2026-12-25"
+            "2026-12-31"
           ]
         },
         {
@@ -357,6 +357,15 @@
           "class": "Yoga Flow",
           "dates": [
             "2026-12-28"
+          ]
+        },
+        {
+          "studio": "happy-melon-armadale",
+          "day": "Wed",
+          "time": "9:30–10:30 AM",
+          "class": "Yoga Flow",
+          "dates": [
+            "2026-12-30"
           ]
         },
         {
@@ -502,6 +511,33 @@
           "dates": [
             "2026-12-29"
           ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "8:00–9:00 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "9:30–10:30 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "10:45–11:45 AM",
+          "class": "Yin Yoga",
+          "dates": [
+            "2026-12-31"
+          ]
         }
       ]
     },
@@ -608,15 +644,6 @@
           "class": "Strong Flow Yoga",
           "dates": [
             "2026-12-30"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Fri",
-          "time": "6:00–7:00 AM",
-          "class": "Strong Flow Yoga",
-          "dates": [
-            "2026-12-25"
           ]
         },
         {
@@ -942,7 +969,8 @@
           "time": "9:30–10:30 AM",
           "class": "Dynamic Flow",
           "dates": [
-            "2027-01-01"
+            "2027-01-01",
+            "2027-01-08"
           ]
         }
       ]
@@ -957,7 +985,26 @@
         "Shelly Armstrong",
         "Shell Armstrong"
       ],
-      "classes": []
+      "classes": [
+        {
+          "studio": "grass-roots-st-kilda",
+          "day": "Fri",
+          "time": "7:30–8:30 AM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "studio": "grass-roots-st-kilda",
+          "day": "Fri",
+          "time": "9:30–10:30 AM",
+          "class": "Vinyasa flow",
+          "dates": [
+            "2027-01-08"
+          ]
+        }
+      ]
     },
     "Steph Philip": {
       "name": {
@@ -1031,7 +1078,7 @@
           "time": "8:00–9:00 AM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2026-12-24"
+            "2026-12-31"
           ]
         },
         {
@@ -1040,7 +1087,7 @@
           "time": "9:30–10:30 AM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-24"
+            "2026-12-31"
           ]
         },
         {
@@ -1077,6 +1124,33 @@
           "class": "Slow Flow",
           "dates": [
             "2026-12-26"
+          ]
+        },
+        {
+          "studio": "here-yoga-malvern",
+          "day": "Thu",
+          "time": "5:00–6:00 PM",
+          "class": "Dynamic Flow",
+          "dates": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "studio": "here-yoga-malvern",
+          "day": "Thu",
+          "time": "6:15–7:15 PM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "studio": "here-yoga-malvern",
+          "day": "Thu",
+          "time": "7:30–8:30 PM",
+          "class": "Yin",
+          "dates": [
+            "2027-01-07"
           ]
         },
         {
