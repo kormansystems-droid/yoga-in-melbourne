@@ -258,6 +258,24 @@
           ]
         },
         {
+          "studio": "warrior-one-mordialloc",
+          "day": "Sun",
+          "time": "6:00–7:00 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        {
+          "studio": "warrior-one-mordialloc",
+          "day": "Sun",
+          "time": "9:30–10:30 AM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        {
           "studio": "grass-roots-st-kilda",
           "day": "Fri",
           "time": "12:15–1:15 PM",
@@ -337,7 +355,7 @@
           "time": "4:00–5:00 PM",
           "class": "Slow Flow Yoga",
           "dates": [
-            "2026-12-27"
+            "2027-01-03"
           ]
         },
         {
@@ -346,7 +364,7 @@
           "time": "5:15–6:15 PM",
           "class": "Yin Yoga",
           "dates": [
-            "2026-12-27"
+            "2027-01-03"
           ]
         },
         {
@@ -638,6 +656,33 @@
           "dates": [
             "2027-01-02"
           ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "8:00–9:00 AM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "9:30–10:45 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sun",
+          "time": "11:00–12:00 PM",
+          "class": "Yin Yoga",
+          "dates": [
+            "2027-01-03"
+          ]
         }
       ]
     },
@@ -650,6 +695,33 @@
         "Janita Doelken"
       ],
       "classes": [
+        {
+          "studio": "within-south-yarra",
+          "day": "Sun",
+          "time": "8:00–9:00 AM",
+          "class": "Strong Flow Yoga",
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Sun",
+          "time": "9:30–10:30 AM",
+          "class": "Yin Yoga",
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        {
+          "studio": "grass-roots-st-kilda",
+          "day": "Mon",
+          "time": "6:15–7:15 AM",
+          "class": "Hot Flow",
+          "dates": [
+            "2027-01-11"
+          ]
+        },
         {
           "studio": "grass-roots-st-kilda",
           "day": "Mon",
@@ -665,8 +737,8 @@
           "time": "9:30–10:30 AM",
           "class": "Vinyasa flow",
           "dates": [
-            "2026-12-28",
-            "2027-01-04"
+            "2027-01-04",
+            "2027-01-11"
           ]
         },
         {
@@ -693,8 +765,8 @@
           "time": "4:00–5:00 PM",
           "class": "Vinyasa flow",
           "dates": [
-            "2026-12-27",
-            "2027-01-03"
+            "2027-01-03",
+            "2027-01-10"
           ]
         },
         {
@@ -703,8 +775,8 @@
           "time": "5:15–6:15 PM",
           "class": "Yin",
           "dates": [
-            "2026-12-27",
-            "2027-01-03"
+            "2027-01-03",
+            "2027-01-10"
           ]
         }
       ]
@@ -843,10 +915,10 @@
         {
           "studio": "warrior-one-mordialloc",
           "day": "Sun",
-          "time": "8:00–9:00 AM",
+          "time": "6:00–7:00 AM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-27"
+            "2027-01-03"
           ]
         },
         {
@@ -855,7 +927,7 @@
           "time": "10:45–12:00 PM",
           "class": "Yin & Yoga Nidra",
           "dates": [
-            "2026-12-27"
+            "2027-01-03"
           ]
         },
         {
@@ -1074,15 +1146,6 @@
         {
           "studio": "here-yoga-malvern",
           "day": "Mon",
-          "time": "9:00–10:00 AM",
-          "class": "Dynamic Flow",
-          "dates": [
-            "2026-12-28"
-          ]
-        },
-        {
-          "studio": "here-yoga-malvern",
-          "day": "Mon",
           "time": "5:00–6:00 PM",
           "class": "Dynamic Flow",
           "dates": [
@@ -1178,7 +1241,7 @@
           "time": "10:45–11:45 AM",
           "class": "Yin & Sound Bowls",
           "dates": [
-            "2026-12-27"
+            "2027-01-03"
           ]
         },
         {
@@ -1187,7 +1250,7 @@
           "time": "12:15–1:15 PM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-27"
+            "2027-01-03"
           ]
         },
         {
@@ -1278,8 +1341,8 @@
           "time": "10:00–11:00 AM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-27",
-            "2027-01-03"
+            "2027-01-03",
+            "2027-01-10"
           ]
         }
       ]
