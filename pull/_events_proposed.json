@@ -143,6 +143,42 @@
       "source": "page"
     },
     {
+      "id": "momence:40780:embodied awakening a weekend of somatic ",
+      "studio": "here-yoga-malvern",
+      "kind": "training",
+      "title": "Embodied Awakening A weekend of somatic yoga with Lara Zilibowitz",
+      "teacher": "Lara Zilibowitz",
+      "starts": "2027-02-27T14:00:00+11:00",
+      "ends": "2027-02-28T15:00:00+11:00",
+      "price": 120,
+      "url": "https://momence.com/s/149600987",
+      "source": "momence"
+    },
+    {
+      "id": "momence:40780:embody nature’s rhythm: a vinyasa master",
+      "studio": "here-yoga-malvern",
+      "kind": "workshop",
+      "title": "Embody Nature’s Rhythm: A Vinyasa Masterclass",
+      "teacher": "Lara Zilibowitz",
+      "starts": "2027-02-27T14:00:00+11:00",
+      "ends": "2027-02-27T16:00:00+11:00",
+      "price": 66,
+      "url": "https://momence.com/s/149599559",
+      "source": "momence"
+    },
+    {
+      "id": "momence:40780:somatic yin journey through the chakras",
+      "studio": "here-yoga-malvern",
+      "kind": "workshop",
+      "title": "Somatic Yin Journey Through the Chakras",
+      "teacher": "Lara Zilibowitz",
+      "starts": "2027-02-28T13:00:00+11:00",
+      "ends": "2027-02-28T15:00:00+11:00",
+      "price": 66,
+      "url": "https://momence.com/s/149600178",
+      "source": "momence"
+    },
+    {
       "id": "momence:34431:yin path 30 hr teacher training",
       "studio": "grass-roots-st-kilda",
       "kind": "training",
@@ -152,6 +188,30 @@
       "ends": "2027-03-14T18:15:00+11:00",
       "price": 1150,
       "url": "https://momence.com/s/143278376",
+      "source": "momence"
+    },
+    {
+      "id": "momence:34431:dream awake: the art of conscious dreami",
+      "studio": "grass-roots-st-kilda",
+      "kind": "workshop",
+      "title": "Dream Awake: The Art of Conscious Dreaming",
+      "teacher": "Cat Kabira",
+      "starts": "2027-04-16T19:00:00+10:00",
+      "ends": "2027-04-16T20:30:00+10:00",
+      "price": 60,
+      "url": "https://momence.com/s/149328558",
+      "source": "momence"
+    },
+    {
+      "id": "momence:34431:discover your supersenses: the foundatio",
+      "studio": "grass-roots-st-kilda",
+      "kind": "training",
+      "title": "Discover Your Supersenses: The Foundations of Energy Healing",
+      "teacher": "Cat Kabira",
+      "starts": "2027-04-17T11:30:00+10:00",
+      "ends": "2027-04-18T15:30:00+10:00",
+      "price": 295,
+      "url": "https://momence.com/s/149328618",
       "source": "momence"
     },
     {

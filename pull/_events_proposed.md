@@ -1,6 +1,6 @@
 # Events: proposed changes
 
-11 new · 2 changed · 28 dropped · 14 live after this.
+16 new · 2 changed · 28 dropped · 19 live after this.
 
 Nothing here is on the site. Reply with what to keep and I will publish it.
 
@@ -26,8 +26,18 @@ Nothing here is on the site. Reply with what to keep and I will publish it.
   https://momence.com/s/148499521
 - **The Perimenopause Conversation: Understanding What's Happening to Your Body** · 2027-02-24 · warrior-one-mordialloc · $55  
   https://warrioroneyoga.com.au/workshops/
+- **Embodied Awakening A weekend of somatic yoga with Lara Zilibowitz** · 2027-02-27 · here-yoga-malvern · Lara Zilibowitz · $120  
+  https://momence.com/s/149600987
+- **Embody Nature’s Rhythm: A Vinyasa Masterclass** · 2027-02-27 · here-yoga-malvern · Lara Zilibowitz · $66  
+  https://momence.com/s/149599559
+- **Somatic Yin Journey Through the Chakras** · 2027-02-28 · here-yoga-malvern · Lara Zilibowitz · $66  
+  https://momence.com/s/149600178
 - **Yin Path 30 Hr Teacher Training** · 2027-03-06 · grass-roots-st-kilda · Janita Doelken &  Alessia Frisina · $1150  
   https://momence.com/s/143278376
+- **Dream Awake: The Art of Conscious Dreaming** · 2027-04-16 · grass-roots-st-kilda · Cat Kabira · $60  
+  https://momence.com/s/149328558
+- **Discover Your Supersenses: The Foundations of Energy Healing** · 2027-04-17 · grass-roots-st-kilda · Cat Kabira · $295  
+  https://momence.com/s/149328618
 
 ## Changed
 
