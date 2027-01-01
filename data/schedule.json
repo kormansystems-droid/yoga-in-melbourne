@@ -331,24 +331,6 @@
         },
         {
           "studio": "warrior-one-mordialloc",
-          "day": "Thu",
-          "time": "6:00–7:00 AM",
-          "class": "Vinyasa Flow",
-          "dates": [
-            "2026-12-31"
-          ]
-        },
-        {
-          "studio": "warrior-one-mordialloc",
-          "day": "Thu",
-          "time": "9:30–10:30 AM",
-          "class": "Slow Flow",
-          "dates": [
-            "2026-12-31"
-          ]
-        },
-        {
-          "studio": "warrior-one-mordialloc",
           "day": "Fri",
           "time": "6:00–7:00 AM",
           "class": "Vinyasa Flow",
@@ -526,19 +508,10 @@
         {
           "studio": "happy-melon-armadale",
           "day": "Tue",
-          "time": "9:30–10:30 AM",
+          "time": "6:15–7:15 PM",
           "class": "Yoga Flow",
           "dates": [
-            "2026-12-29"
-          ]
-        },
-        {
-          "studio": "happy-melon-armadale",
-          "day": "Wed",
-          "time": "9:30–10:30 AM",
-          "class": "Yoga Flow",
-          "dates": [
-            "2026-12-30"
+            "2027-01-05"
           ]
         },
         {
@@ -689,10 +662,19 @@
         {
           "studio": "warrior-one-brighton",
           "day": "Thu",
-          "time": "8:00–9:00 AM",
+          "time": "6:00–7:00 AM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2026-12-31"
+            "2027-01-07"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "7:30–8:30 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2027-01-07"
           ]
         },
         {
@@ -701,25 +683,7 @@
           "time": "9:30–10:30 AM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2026-12-31"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Thu",
-          "time": "10:45–11:45 AM",
-          "class": "Yin Yoga",
-          "dates": [
-            "2026-12-31"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Fri",
-          "time": "8:00–9:00 AM",
-          "class": "Vinyasa Flow",
-          "dates": [
-            "2027-01-01"
+            "2027-01-07"
           ]
         },
         {
@@ -734,17 +698,8 @@
         {
           "studio": "warrior-one-brighton",
           "day": "Fri",
-          "time": "9:30–10:30 AM",
+          "time": "9:30–10:45 AM",
           "class": "Vinyasa Flow",
-          "dates": [
-            "2027-01-01"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Fri",
-          "time": "10:45–11:45 AM",
-          "class": "Yin Yoga",
           "dates": [
             "2027-01-01"
           ]
@@ -922,33 +877,6 @@
       "classes": [
         {
           "studio": "within-south-yarra",
-          "day": "Fri",
-          "time": "6:00–7:00 AM",
-          "class": "Strong Flow Yoga",
-          "dates": [
-            "2027-01-01"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Fri",
-          "time": "7:30–8:30 AM",
-          "class": "Slow Flow Yoga",
-          "dates": [
-            "2027-01-01"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Fri",
-          "time": "9:30–10:30 AM",
-          "class": "Strong Flow Yoga",
-          "dates": [
-            "2027-01-01"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
           "day": "Sat",
           "time": "7:30–9:00 AM",
           "class": "Strong Flow 90 Mins",
@@ -985,6 +913,33 @@
           "class": "Yin & Yoga Nidra",
           "dates": [
             "2027-01-06"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "10:45–11:45 AM",
+          "class": "Yin & Yoga Nidra",
+          "dates": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "12:15–1:15 PM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "7:30–8:30 PM",
+          "class": "Yin & Yoga Nidra",
+          "dates": [
+            "2027-01-07"
           ]
         },
         {
@@ -1242,11 +1197,20 @@
         {
           "studio": "here-yoga-malvern",
           "day": "Fri",
+          "time": "7:15–8:15 AM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-15"
+          ]
+        },
+        {
+          "studio": "here-yoga-malvern",
+          "day": "Fri",
           "time": "9:30–10:30 AM",
           "class": "Dynamic Flow",
           "dates": [
-            "2027-01-01",
-            "2027-01-08"
+            "2027-01-08",
+            "2027-01-15"
           ]
         }
       ]
@@ -1277,7 +1241,8 @@
           "time": "7:30–8:30 AM",
           "class": "Slow Flow",
           "dates": [
-            "2027-01-08"
+            "2027-01-08",
+            "2027-01-15"
           ]
         },
         {
@@ -1286,7 +1251,8 @@
           "time": "9:30–10:30 AM",
           "class": "Vinyasa flow",
           "dates": [
-            "2027-01-08"
+            "2027-01-08",
+            "2027-01-15"
           ]
         }
       ]
@@ -1323,6 +1289,24 @@
         },
         {
           "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "5:00–6:00 PM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Thu",
+          "time": "6:15–7:15 PM",
+          "class": "Yin & Sound Bowls",
+          "dates": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
           "day": "Sun",
           "time": "10:45–11:45 AM",
           "class": "Yin & Sound Bowls",
@@ -1345,7 +1329,7 @@
           "time": "8:00–9:00 AM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2026-12-31"
+            "2027-01-07"
           ]
         },
         {
@@ -1354,7 +1338,7 @@
           "time": "9:30–10:30 AM",
           "class": "Slow Flow",
           "dates": [
-            "2026-12-31"
+            "2027-01-07"
           ]
         },
         {
