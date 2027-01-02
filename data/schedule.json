@@ -331,24 +331,6 @@
         },
         {
           "studio": "warrior-one-mordialloc",
-          "day": "Fri",
-          "time": "6:00–7:00 AM",
-          "class": "Vinyasa Flow",
-          "dates": [
-            "2027-01-01"
-          ]
-        },
-        {
-          "studio": "warrior-one-mordialloc",
-          "day": "Fri",
-          "time": "9:30–10:30 AM",
-          "class": "Slow Flow",
-          "dates": [
-            "2027-01-01"
-          ]
-        },
-        {
-          "studio": "warrior-one-mordialloc",
           "day": "Sat",
           "time": "6:00–7:00 AM",
           "class": "Vinyasa Flow",
@@ -389,7 +371,8 @@
           "time": "12:15–1:15 PM",
           "class": "Yin",
           "dates": [
-            "2027-01-08"
+            "2027-01-08",
+            "2027-01-15"
           ]
         }
       ]
@@ -459,6 +442,33 @@
         },
         {
           "studio": "within-south-yarra",
+          "day": "Fri",
+          "time": "6:00–7:00 AM",
+          "class": "Strong Flow Yoga",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Fri",
+          "time": "7:30–8:30 AM",
+          "class": "Slow Flow Yoga",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
+          "day": "Fri",
+          "time": "9:30–10:30 AM",
+          "class": "Strong Flow Yoga",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "studio": "within-south-yarra",
           "day": "Sun",
           "time": "4:00–5:00 PM",
           "class": "Slow Flow Yoga",
@@ -491,8 +501,8 @@
           "time": "8:00–9:00 AM",
           "class": "Hot Flow",
           "dates": [
-            "2027-01-02",
-            "2027-01-09"
+            "2027-01-09",
+            "2027-01-16"
           ]
         },
         {
@@ -501,8 +511,8 @@
           "time": "9:30–10:45 AM",
           "class": "Extended Vinyasa Flow (75mins)",
           "dates": [
-            "2027-01-02",
-            "2027-01-09"
+            "2027-01-09",
+            "2027-01-16"
           ]
         },
         {
@@ -689,28 +699,28 @@
         {
           "studio": "warrior-one-brighton",
           "day": "Fri",
-          "time": "8:00–9:00 AM",
-          "class": "Slow Flow",
-          "dates": [
-            "2027-01-01"
-          ]
-        },
-        {
-          "studio": "warrior-one-brighton",
-          "day": "Fri",
-          "time": "9:30–10:45 AM",
+          "time": "6:00–7:00 AM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2027-01-01"
+            "2027-01-08"
           ]
         },
         {
           "studio": "warrior-one-brighton",
           "day": "Fri",
-          "time": "11:00–12:00 PM",
-          "class": "Yin Yoga",
+          "time": "7:30–8:30 AM",
+          "class": "Vinyasa Flow",
           "dates": [
-            "2027-01-01"
+            "2027-01-08"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Fri",
+          "time": "9:30–10:30 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2027-01-08"
           ]
         },
         {
@@ -874,26 +884,7 @@
         "Masha Gorodilova",
         "Masha"
       ],
-      "classes": [
-        {
-          "studio": "within-south-yarra",
-          "day": "Sat",
-          "time": "7:30–9:00 AM",
-          "class": "Strong Flow 90 Mins",
-          "dates": [
-            "2027-01-02"
-          ]
-        },
-        {
-          "studio": "within-south-yarra",
-          "day": "Sat",
-          "time": "9:30–10:30 AM",
-          "class": "Strong Flow Yoga",
-          "dates": [
-            "2027-01-02"
-          ]
-        }
-      ]
+      "classes": []
     },
     "Rayne Watkin": {
       "name": {
@@ -943,6 +934,24 @@
           ]
         },
         {
+          "studio": "warrior-one-brighton",
+          "day": "Fri",
+          "time": "10:45–11:45 AM",
+          "class": "Yin & Yoga Nidra",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Fri",
+          "time": "12:15–1:15 PM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
           "studio": "warrior-one-mordialloc",
           "day": "Mon",
           "time": "6:00–7:00 AM",
@@ -976,6 +985,24 @@
           "class": "Yin & Yoga Nidra",
           "dates": [
             "2027-01-05"
+          ]
+        },
+        {
+          "studio": "warrior-one-mordialloc",
+          "day": "Sat",
+          "time": "6:00–7:00 AM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-02"
+          ]
+        },
+        {
+          "studio": "warrior-one-mordialloc",
+          "day": "Sat",
+          "time": "10:45–12:00 PM",
+          "class": "Yin & Yoga Nidra",
+          "dates": [
+            "2027-01-02"
           ]
         },
         {
@@ -1058,6 +1085,33 @@
           "class": "Vinyasa Flow",
           "dates": [
             "2027-01-06"
+          ]
+        },
+        {
+          "studio": "good-vibes-collingwood",
+          "day": "Sat",
+          "time": "8:00–9:00 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2027-01-16"
+          ]
+        },
+        {
+          "studio": "good-vibes-collingwood",
+          "day": "Sat",
+          "time": "9:30–10:30 AM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2027-01-16"
+          ]
+        },
+        {
+          "studio": "good-vibes-collingwood",
+          "day": "Sat",
+          "time": "11:00–12:15 PM",
+          "class": "Vinyasa Flow",
+          "dates": [
+            "2027-01-16"
           ]
         },
         {
@@ -1241,8 +1295,7 @@
           "time": "7:30–8:30 AM",
           "class": "Slow Flow",
           "dates": [
-            "2027-01-08",
-            "2027-01-15"
+            "2027-01-08"
           ]
         },
         {
@@ -1251,8 +1304,7 @@
           "time": "9:30–10:30 AM",
           "class": "Vinyasa flow",
           "dates": [
-            "2027-01-08",
-            "2027-01-15"
+            "2027-01-08"
           ]
         }
       ]
@@ -1307,6 +1359,42 @@
         },
         {
           "studio": "warrior-one-brighton",
+          "day": "Fri",
+          "time": "5:00–6:00 PM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Fri",
+          "time": "6:15–7:15 PM",
+          "class": "Yin & Sound Bowls",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sat",
+          "time": "10:45–11:45 AM",
+          "class": "Yin & Sound Bowls",
+          "dates": [
+            "2027-01-02"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
+          "day": "Sat",
+          "time": "12:15–1:15 PM",
+          "class": "Slow Flow",
+          "dates": [
+            "2027-01-02"
+          ]
+        },
+        {
+          "studio": "warrior-one-brighton",
           "day": "Sun",
           "time": "10:45–11:45 AM",
           "class": "Yin & Sound Bowls",
@@ -1347,7 +1435,7 @@
           "time": "8:00–9:00 AM",
           "class": "Vinyasa Flow",
           "dates": [
-            "2027-01-01"
+            "2027-01-08"
           ]
         },
         {
@@ -1356,25 +1444,7 @@
           "time": "9:30–10:30 AM",
           "class": "Slow Flow",
           "dates": [
-            "2027-01-01"
-          ]
-        },
-        {
-          "studio": "warrior-one-mordialloc",
-          "day": "Sat",
-          "time": "8:00–9:00 AM",
-          "class": "Vinyasa Flow",
-          "dates": [
-            "2027-01-02"
-          ]
-        },
-        {
-          "studio": "warrior-one-mordialloc",
-          "day": "Sat",
-          "time": "9:30–10:30 AM",
-          "class": "Slow Flow",
-          "dates": [
-            "2027-01-02"
+            "2027-01-08"
           ]
         },
         {
